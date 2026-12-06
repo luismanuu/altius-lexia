@@ -1,0 +1,5 @@
+icon names seen (16): add arrow_forward call check close copyright encrypted expand_more location_on mail menu public schedule shield speed verified_user
+font files requested: /_next/static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2 /_next/static/media/1b99372b3eaef0c8-s.p.0gx2haw2tmll8.woff2 /_next/static/media/7ebf22b5a21034f8-s.p.10_7676vm7pyy.woff2 https://fonts.gstatic.com/s/materialsymbolsoutlined/v389/kJEPBvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJO1Q.woff2
+Google Fonts requests: 24
+PASS 55  FAIL 1  TOTAL 56
+  FAIL 24 Google Fonts requests, e.g. https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap

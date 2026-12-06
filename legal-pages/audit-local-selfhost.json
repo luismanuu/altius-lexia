@@ -1,0 +1,73 @@
+{
+  "base": "http://localhost:3417",
+  "cookies": [],
+  "setCookieHeaders": [],
+  "requestHosts": {
+    "localhost:3417": 489
+  },
+  "storage": {
+    "/": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/practicas": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/sectores": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/nosotros": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/faq": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/contacto": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/politica-de-cookies": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/politica-de-privacidad": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    },
+    "/terminos-y-condiciones": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": []
+    }
+  }
+}

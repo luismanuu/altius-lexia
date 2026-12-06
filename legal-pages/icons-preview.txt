@@ -1,0 +1,4 @@
+icon names seen (16): add arrow_forward call check close copyright encrypted expand_more location_on mail menu public schedule shield speed verified_user
+font files requested: /_next/static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2?dpl=dpl_xQWX1NmQPbXKazG4gS7ZhQ8ErfJ3 /_next/static/media/1b99372b3eaef0c8-s.p.0gx2haw2tmll8.woff2?dpl=dpl_xQWX1NmQPbXKazG4gS7ZhQ8ErfJ3 /_next/static/media/7ebf22b5a21034f8-s.p.10_7676vm7pyy.woff2?dpl=dpl_xQWX1NmQPbXKazG4gS7ZhQ8ErfJ3 /fonts/material-symbols-outlined.woff2
+Google Fonts requests: 0
+PASS 56  FAIL 0  TOTAL 56
