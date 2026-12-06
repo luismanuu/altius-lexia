@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { ConsentCheckboxes, ConsentNotice } from "./ConsentFields";
 
 const inputCls =
   "w-full bg-surface-container-high border-none text-on-surface py-4 px-4 focus:ring-2 focus:ring-primary-container/50 focus:outline-none transition-all";
@@ -133,6 +134,8 @@ export default function ContactoForm() {
         />
       </div>
 
+      <ConsentCheckboxes idPrefix="c" />
+
       <div
         role="status"
         aria-live="polite"
@@ -150,9 +153,7 @@ export default function ContactoForm() {
         {submitting ? "Enviando..." : "Agendar Consulta"}
       </button>
 
-      <p className="font-mono text-[10px] text-outline-variant text-center uppercase tracking-wider">
-        Tu información está protegida bajo nuestras políticas de privacidad
-      </p>
+      <ConsentNotice />
     </form>
   );
 }

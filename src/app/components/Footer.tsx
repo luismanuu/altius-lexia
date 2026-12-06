@@ -1,4 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
+
+const legalLinks = [
+  { href: "/politica-de-privacidad", label: "Política de Privacidad" },
+  { href: "/politica-de-cookies", label: "Política de Cookies" },
+  { href: "/terminos-y-condiciones", label: "Términos y Condiciones" },
+];
 
 export default function Footer() {
   return (
@@ -16,6 +23,17 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Altius Lexia. Sistemas Legales Arquitectónicos.
           </p>
         </div>
+        <nav aria-label="Legal" className="flex flex-wrap justify-center md:justify-end gap-x-8">
+          {legalLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="py-3 font-mono text-xs text-body-muted hover:text-primary transition-colors"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   );

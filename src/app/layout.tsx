@@ -39,12 +39,6 @@ export default function RootLayout({
       lang="es"
       className={`dark ${outfit.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-          rel="stylesheet"
-        />
-      </head>
       <body className="bg-surface text-on-surface font-outfit antialiased selection:bg-primary-container selection:text-on-primary-container">
         <Navbar />
         <main>{children}</main>

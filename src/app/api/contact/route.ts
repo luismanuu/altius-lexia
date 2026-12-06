@@ -19,6 +19,8 @@ const schema = z.object({
   message: z.string().trim().min(10).max(2000),
   company: z.string().trim().max(100).optional(),
   subject: z.string().trim().max(50).optional(),
+  privacy: z.literal("on", { error: "Debes aceptar la Política de Privacidad para enviar tu consulta." }),
+  newsletter: z.literal("on").optional(),
 });
 
 export async function POST(req: Request) {
@@ -48,7 +50,7 @@ export async function POST(req: Request) {
     );
   }
 
-  const { name, email, message, company, subject } = parsed.data;
+  const { name, email, message, company, subject, newsletter } = parsed.data;
   const subjectLabel = subject ? subjectLabels[subject] ?? subject : null;
   const resend = new Resend(apiKey);
 
@@ -59,6 +61,8 @@ export async function POST(req: Request) {
       <p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
       ${company ? `<p><strong>Empresa:</strong> ${escapeHtml(company)}</p>` : ""}
       ${subjectLabel ? `<p><strong>Asunto:</strong> ${escapeHtml(subjectLabel)}</p>` : ""}
+      <p><strong>Política de Privacidad:</strong> aceptada</p>
+      <p><strong>Boletines:</strong> ${newsletter ? "Sí" : "No"}</p>
       <p><strong>Mensaje:</strong></p>
       <p style="white-space:pre-wrap;background:#f5f5f5;padding:12px;border-radius:4px">${escapeHtml(message)}</p>
     </div>
