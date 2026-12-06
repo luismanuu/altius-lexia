@@ -1,0 +1,66 @@
+{
+  "base": "https://altiuslexia.com",
+  "cookies": [],
+  "setCookieHeaders": [],
+  "requestHosts": {
+    "altiuslexia.com": 261,
+    "fonts.googleapis.com": 6,
+    "fonts.gstatic.com": 6
+  },
+  "storage": {
+    "/": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/practicas": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/sectores": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/nosotros": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/faq": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/contacto": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    }
+  }
+}

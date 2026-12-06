@@ -1,0 +1,28 @@
+{
+  "base": "http://localhost:3418",
+  "cookies": [
+    {
+      "name": "ctrl_cookie",
+      "domain": "localhost",
+      "expires": 1796515341.902358,
+      "httpOnly": false
+    }
+  ],
+  "setCookieHeaders": [
+    "http://localhost:3418/ -> ctrl_cookie"
+  ],
+  "requestHosts": {
+    "localhost:3418": 1
+  },
+  "storage": {
+    "/": {
+      "localStorage": [
+        "ctrl_ls"
+      ],
+      "sessionStorage": [],
+      "documentCookie": "ctrl_cookie=1",
+      "scripts": [],
+      "stylesheets": []
+    }
+  }
+}

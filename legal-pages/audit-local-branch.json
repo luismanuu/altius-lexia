@@ -1,0 +1,93 @@
+{
+  "base": "http://localhost:3417",
+  "cookies": [],
+  "setCookieHeaders": [],
+  "requestHosts": {
+    "localhost:3417": 483,
+    "fonts.googleapis.com": 9,
+    "fonts.gstatic.com": 9
+  },
+  "storage": {
+    "/": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/practicas": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/sectores": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/nosotros": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/faq": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/contacto": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/politica-de-cookies": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/politica-de-privacidad": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    },
+    "/terminos-y-condiciones": {
+      "localStorage": [],
+      "sessionStorage": [],
+      "documentCookie": "",
+      "scripts": [],
+      "stylesheets": [
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      ]
+    }
+  }
+}
