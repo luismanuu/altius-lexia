@@ -36,7 +36,6 @@ En esta política, el término "cookies" incluye también tecnologías equivalen
 | Nombre de la Cookie / Tecnología | Proveedor | Tipo / Finalidad | Duración |
 | :--- | :--- | :--- | :--- |
 | Ninguna cookie ni almacenamiento local | No aplica | El Sitio Web no instala cookies propias ni de terceros, ni guarda datos en el almacenamiento local (*Local Storage*) o de sesión del navegador. | No aplica |
-| Google Fonts (iconos *Material Symbols*) | Terceros (Google LLC) | **Funcionalidad:** Sirve la tipografía de iconos del Sitio Web desde `fonts.googleapis.com` y `fonts.gstatic.com`. No instala cookies; al solicitar este recurso, el navegador comunica su dirección IP a Google. | No aplica |
 
 ---
 

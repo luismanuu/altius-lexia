@@ -32,10 +32,33 @@
   --font-mono: var(--font-jetbrains-next), monospace;
 }
 
-/* Material Symbols — thin stroke, weight 200 */
+/* Material Symbols — thin stroke, weight 200, self-hosted (Apache-2.0, see public/fonts).
+   The file is a static FILL 0 / wght 200 / GRAD 0 / opsz 24 instance holding ONLY the icons the
+   site uses. A new icon renders as plain text until the file is regenerated with it added:
+   https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0&icon_names=add,arrow_forward,call,check,close,copyright,encrypted,expand_more,location_on,mail,menu,public,schedule,shield,speed,verified_user
+   (icon_names sorted alphabetically; download the woff2 that CSS points to.) */
+@font-face {
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: block;
+  src: url('/fonts/material-symbols-outlined.woff2') format('woff2');
+}
+
 .material-symbols-outlined {
-  font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
   font-size: 1.5rem;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
 }
 
 /* Glassmorphism utility */
