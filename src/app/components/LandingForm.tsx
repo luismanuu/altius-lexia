@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { ConsentCheckboxes, ConsentNotice } from "./ConsentFields";
 
 const inputCls =
   "w-full bg-surface-container-high border-none text-on-surface py-4 px-4 focus:ring-2 focus:ring-primary-container/50 focus:outline-none transition-all";
@@ -94,6 +95,7 @@ export default function LandingForm() {
           className={`${inputCls} resize-none`}
         />
       </div>
+      <ConsentCheckboxes idPrefix="lp" />
       <div
         role="status"
         aria-live="polite"
@@ -109,6 +111,7 @@ export default function LandingForm() {
       >
         {submitting ? "Enviando..." : "Agendar Consulta"}
       </button>
+      <ConsentNotice />
     </form>
   );
 }

@@ -18,7 +18,7 @@ En **Altius Lexia**, respetamos su privacidad y nos comprometemos a proteger los
 Dependiendo de su interacción con nuestro Sitio Web y servicios, podemos recopilar las siguientes categorías de datos personales:
 * **Datos identificativos y de contacto:** Nombre completo, correo electrónico corporativo o personal, número de teléfono, cargo y empresa u organización a la que pertenece.
 * **Datos profesionales y comerciales:** Información proporcionada en consultas estratégicas, mensajes sobre proyectos tecnológicos, requerimientos de asesoría legal, propiedad intelectual, privacidad o ciberseguridad.
-* **Datos de navegación y técnicos:** Dirección IP, tipo de navegador, sistema operativo, páginas visitadas, tiempo de permanencia e identificadores de cookies (sujeto a nuestra Política de Cookies).
+* **Datos de navegación y técnicos:** Dirección IP, tipo de navegador, sistema operativo, páginas visitadas, tiempo de permanencia e identificadores de cookies (sujeto a nuestra [Política de Cookies](/politica-de-cookies)).
 
 *No recopilamos deliberadamente datos sensibles ni datos de niñas, niños o adolescentes a través de los formularios públicos de este Sitio Web.*
 
@@ -78,7 +78,7 @@ De conformidad con los artículos 37 y 39 de la LOPDP (seguridad desde el diseñ
 ---
 
 ## 8. Uso de Cookies y Tecnologías Similares
-Este Sitio Web utiliza cookies técnicas necesarias para su funcionamiento y, previo su consentimiento explícito, cookies analíticas o de terceros. Puede gestionar, configurar o rechazar el uso de cookies no esenciales en cualquier momento a través de nuestro panel de configuración o mediante los ajustes de su navegador. Para más información, consulte nuestra **Política de Cookies**.
+Este Sitio Web utiliza cookies técnicas necesarias para su funcionamiento y, previo su consentimiento explícito, cookies analíticas o de terceros. Puede gestionar, configurar o rechazar el uso de cookies no esenciales en cualquier momento a través de nuestro panel de configuración o mediante los ajustes de su navegador. Para más información, consulte nuestra [**Política de Cookies**](/politica-de-cookies).
 
 ---
 

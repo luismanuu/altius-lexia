@@ -35,9 +35,8 @@ En esta política, el término "cookies" incluye también tecnologías equivalen
 
 | Nombre de la Cookie / Tecnología | Proveedor | Tipo / Finalidad | Duración |
 | :--- | :--- | :--- | :--- |
-| `al_consent_status` *(ajustar al nombre técnico del CMP)* | Propia (Altius Lexia) | **Técnica:** Almacena las preferencias de aceptación o rechazo de cookies del usuario. | 12 meses |
-| `__cf_bm` / `csrf_token` *(ajustar según infraestructura)* | Propia / Infraestructura Cloud | **Técnica / Seguridad:** Protege el sitio y los formularios contra tráfico automatizado malicioso. | Sesión / 30 minutos |
-| `_ga` / `_ga_*` *(mantener solo si se usa Google Analytics)* | Terceros (Google LLC) | **Analítica:** Distingue usuarios únicos y genera estadísticas agregadas de tráfico web. | Hasta 24 meses |
+| Ninguna cookie ni almacenamiento local | No aplica | El Sitio Web no instala cookies propias ni de terceros, ni guarda datos en el almacenamiento local (*Local Storage*) o de sesión del navegador. | No aplica |
+| Google Fonts (iconos *Material Symbols*) | Terceros (Google LLC) | **Funcionalidad:** Sirve la tipografía de iconos del Sitio Web desde `fonts.googleapis.com` y `fonts.gstatic.com`. No instala cookies; al solicitar este recurso, el navegador comunica su dirección IP a Google. | No aplica |
 
 ---
 
@@ -65,4 +64,4 @@ Tenga en cuenta que bloquear las cookies estrictamente necesarias puede afectar 
 ## 6. Actualizaciones y Más Información
 Esta Política de Cookies puede modificarse en función de exigencias regulatorias de la Superintendencia de Protección de Datos Personales (SPDP) o por cambios técnicos en los servicios integrados en el Sitio Web.
 
-Para conocer más sobre cómo tratamos sus datos personales y cómo ejercer sus derechos de acceso, rectificación, actualización, eliminación, oposición, portabilidad o suspensión, consulte nuestra **Política de Privacidad** o escríbanos a **nexus@altiuslexia.com**.
+Para conocer más sobre cómo tratamos sus datos personales y cómo ejercer sus derechos de acceso, rectificación, actualización, eliminación, oposición, portabilidad o suspensión, consulte nuestra [**Política de Privacidad**](/politica-de-privacidad) o escríbanos a **nexus@altiuslexia.com**.

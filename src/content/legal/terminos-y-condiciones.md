@@ -46,7 +46,7 @@ Queda prohibida la reproducción, distribución, comunicación pública, transfo
 ---
 
 ## 6. Protección de Datos Personales y Cookies
-El tratamiento de los datos personales que el Usuario facilite a través del Sitio Web, así como el uso de cookies y tecnologías similares, se rige por lo dispuesto en nuestra **Política de Privacidad** y nuestra **Política de Cookies**, elaboradas conforme a la Ley Orgánica de Protección de Datos Personales (LOPDP) del Ecuador.
+El tratamiento de los datos personales que el Usuario facilite a través del Sitio Web, así como el uso de cookies y tecnologías similares, se rige por lo dispuesto en nuestra [**Política de Privacidad**](/politica-de-privacidad) y nuestra [**Política de Cookies**](/politica-de-cookies), elaboradas conforme a la Ley Orgánica de Protección de Datos Personales (LOPDP) del Ecuador.
 
 ---
 
